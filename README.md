@@ -42,7 +42,7 @@ This project automates functional and UI test scenarios for the SwiftTranslator
 
 ## Run Tests
 
-npx playwright test
+npx playwright test --headed
 
 
 
