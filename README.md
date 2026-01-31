@@ -1,10 +1,10 @@
-\# ITPM Assignment 1 – Singlish to Sinhala Automation
+## ITPM Assignment 1 – Singlish to Sinhala Automation
 
 Registration Number: IT23248076
 
 
 
-\## Project Description
+## Project Description
 
 This project automates functional and UI test scenarios for the SwiftTranslator
 
@@ -12,7 +12,7 @@ This project automates functional and UI test scenarios for the SwiftTranslator
 
 
 
-\## Prerequisites
+## Prerequisites
 
 \- Node.js (v18 or above)
 
@@ -20,11 +20,11 @@ This project automates functional and UI test scenarios for the SwiftTranslator
 
 
 
-\## Installation Steps
+## Installation Steps
 
 1\. Clone the repository
 
-&nbsp;  git clone https://github.com/username/ITPM\_Assignment\_1.git
+&nbsp;  git clone https://github.com/kavindyaaa/ITPM_Assignment_1.git
 
 
 
@@ -40,13 +40,13 @@ This project automates functional and UI test scenarios for the SwiftTranslator
 
 
 
-\## Run Tests
+## Run Tests
 
 npx playwright test
 
 
 
-\## Notes
+## Notes
 
 \- Tests are written based on Assignment 1 requirements.
 
