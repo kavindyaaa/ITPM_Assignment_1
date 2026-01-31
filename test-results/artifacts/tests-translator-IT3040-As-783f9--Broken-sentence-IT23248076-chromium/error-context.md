@@ -134,7 +134,6 @@
           - img [ref=e151]
         - generic [ref=e153]:
           - generic [ref=e154]: Sinhala
-          - generic [ref=e155]: මම යනwඅ එහෙම නිසා
           - generic [ref=e156]:
             - button "Copy" [ref=e157] [cursor=pointer]:
               - img [ref=e158]

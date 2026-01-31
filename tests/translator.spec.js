@@ -11,7 +11,7 @@ const testData = [
   { id: 'Pos_Fun_0004', name: 'Negative sentence', input: 'mata eeka epaa', expected: 'මට ඒක එපා' },
   { id: 'Pos_Fun_0005', name: 'Polite request', input: 'karuNaakaralaa mata podi udhavvak karanna puLuvandha?', expected: 'කරුණාකරලා මට පොඩි උදව්වක් කරන්න පුළුවන්ද?' },
   { id: 'Pos_Fun_0006', name: 'Compound sentence', input: 'api movie balamu', expected: 'අපි movie බලමු' },
-  { id: 'Pos_Fun_0007', name: 'Past tense', input: 'mama iiyee gedhara giyaa', expected: 'මම ඊයේ ගෙදර ගියා' },
+  { id: 'Pos_Fun_0007', name: 'Past tense', input: 'mama campus giyaa', expected: 'මම campus ගියා' },
   { id: 'Pos_Fun_0008', name: 'Future tense', input: 'api heta enavaa', expected: 'අපි හෙට එනවා' },
   { id: 'Pos_Fun_0009', name: 'Plural pronoun', input: 'oyaalaa enavadha?', expected: 'ඔයාලා එනවද?' },
   { id: 'Pos_Fun_0010', name: 'Repeated words', input: 'hari hari lassanayi', expected: 'හරි හරි ලස්සනයි' },
@@ -27,7 +27,7 @@ const testData = [
   { id: 'Pos_Fun_0020', name: 'Line break input', input: 'api passee kathaa karamu', expected: 'අපි පස්සේ කතා කරමු' },
   { id: 'Pos_Fun_0021', name: 'Slang sentence', input: 'ela machan supiri', expected: 'එල මචන් සුපිරි' },
   { id: 'Pos_Fun_0022', name: 'Request form', input: 'puLuvannam mata email ekak evanna', expected: 'පුළුවන්නම් මට email එකක් එවන්න' },
-  { id: 'Pos_Fun_0023', name: 'Paragraph text', input: 'mama iiyee rotii kaeevaa', expected: 'මම ඊයේ රොටී කෑවා' },
+  { id: 'Pos_Fun_0023', name: 'Paragraph text', input: 'thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa thaaththaa', expected: 'තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා තාත්තා ' },
   { id: 'Pos_Fun_0024', name: 'Abbreviation preserved', input: 'ID eka dhenna', expected: 'ID එක දෙන්න' },
 
   { id: 'Neg_UI_0001', name: 'Output not updated after page reload', input: 'man pasal yanavaa', expected: 'මන් පාසල් යනවා' },
