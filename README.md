@@ -37,6 +37,8 @@ This project automates functional and UI test scenarios for the SwiftTranslator
 3\. Install dependencies
 
 &nbsp;  npm install
+&nbsp; npx playwright install
+
 
 
 
