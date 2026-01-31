@@ -1,0 +1,2309 @@
+{
+  "config": {
+    "configFile": "E:\\IT23248076\\playwright.config.js",
+    "rootDir": "E:/IT23248076",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/IT23248076/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/IT23248076",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "test-results/html-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\translator.spec.js",
+      "file": "tests/translator.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "IT3040 Assignment: Swift Translator Automation",
+          "file": "tests/translator.spec.js",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Pos_Fun_0001: Simple daily sentence | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5780,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0001\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:36:50.837Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-c17ddfac26ebe648c5a2",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0002: Greeting question | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13868,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඔයාට කොහොමද?\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඔයාට කොහොමද?\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඔයාට කොහොමද?\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0002\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:36:56.840Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-45ab4-reeting-question-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-45ab4-reeting-question-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-45ab4-reeting-question-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-8ae9e112a26ec27b2038",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0003: Imperative command | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5288,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0003\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:12.143Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-50c143ae4c37c1dc9dfb",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0004: Negative sentence | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5239,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0004\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:17.713Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-e62d70f0c84c5414fb18",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0005: Polite request | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5025,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0005\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:22.970Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-a0be37c7b09f99deeddd",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0006: Compound sentence | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5165,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0006\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:28.014Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-6553eac3d1ec6ed926ec",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0007: Past tense | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5773,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0007\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:33.193Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-1472e25a6ca38e3ca6e4",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0008: Future tense | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5792,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0008\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:38.982Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-f597e4a8d7fd6cd5acc7",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0009: Plural pronoun | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6625,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0009\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:44.790Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-70b2dfe306a608865494",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0010: Repeated words | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9034,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0010\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:51.427Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-52690b3ebca36b2235d9",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0011: Daily phrase | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6790,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0011\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:00.477Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-eea3047a21eb2e3bcc7d",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0012: English place name | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5997,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0012\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:07.280Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-1196f21836449f567bcc",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0013: Technical term | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5833,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0013\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:13.290Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-504a9926c9c0a563c848",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0014: Daily sentence | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5449,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0014\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:19.135Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-f547083825891e3266fb",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0015: Command informal | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13359,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඉස්සරහට යන්න\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඉස්සරහට යන්න\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"ඉස්සරහට යන්න\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0015\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:24.599Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-66d9a-Command-informal-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-66d9a-Command-informal-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-66d9a-Command-informal-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-959c6ba78f0434b39205",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0016: Date format | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5788,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0016\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:39.293Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-197d8f0904d7166ecf5b",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0017: Past tense | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5767,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0017\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:45.296Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-fde8af0ccdda1cb15e90",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0018: Time format | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7298,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0018\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:51.083Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-d361fae7164007ca525f",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0019: Multiple spaces | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5420,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0019\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:58.401Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-417e18440cb821165176",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0020: Line break input | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4570,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0020\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:03.833Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-0d5125904703fdd6e360",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0021: Slang sentence | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5225,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0021\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:08.417Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-ab0eb314d06d2c2e8679",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0022: Request form | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4573,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0022\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:13.657Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-61d11e28a3157c2bb4ff",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0023: Paragraph text | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5181,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0023\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:18.243Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-1ac6e6aa0459a144b596",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Pos_Fun_0024: Abbreviation preserved | IT23248076",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5449,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Pos_Fun_0024\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:23.435Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-de29dc48c2fd0e835a04",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_UI_0001: Output not updated after page reload | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13502,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"\u001b[7mමන්\u001b[27m ප\u001b[7mා\u001b[27mසල් යනවා\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mman\u001b[27m පසල් යනවා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">man පසල් යනවා</div>\u001b[22m\n\u001b[2m      - unexpected value \"man පසල් යනවා\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"\u001b[7mමන්\u001b[27m ප\u001b[7mා\u001b[27mසල් යනවා\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mman\u001b[27m පසල් යනවා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">man පසල් යනවා</div>\u001b[22m\n\u001b[2m      - unexpected value \"man පසල් යනවා\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"\u001b[7mමන්\u001b[27m ප\u001b[7mා\u001b[27mසල් යනවා\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mman\u001b[27m පසල් යනවා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">man පසල් යනවා</div>\u001b[22m\n\u001b[2m      - unexpected value \"man පසල් යනවා\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_UI_0001\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:28.901Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-ab36e-fter-page-reload-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-ab36e-fter-page-reload-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-ab36e-fter-page-reload-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-a3f531ab2c1bfccc0dcb",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0002: Heavy slang | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13944,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"අඩෝ බන් මොක\u001b[7mද වෙ\u001b[27mන්න\u001b[7mේ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"අඩෝ බ\u001b[7m්\u001b[27mන් මොක\u001b[7mඩ wඑ\u001b[27mන්න\u001b[7mෙ\u001b[27m\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">අඩෝ බ්න් මොකඩ wඑන්නෙ</div>\u001b[22m\n\u001b[2m      - unexpected value \"අඩෝ බ්න් මොකඩ wඑන්නෙ\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"අඩෝ බන් මොක\u001b[7mද වෙ\u001b[27mන්න\u001b[7mේ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"අඩෝ බ\u001b[7m්\u001b[27mන් මොක\u001b[7mඩ wඑ\u001b[27mන්න\u001b[7mෙ\u001b[27m\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">අඩෝ බ්න් මොකඩ wඑන්නෙ</div>\u001b[22m\n\u001b[2m      - unexpected value \"අඩෝ බ්න් මොකඩ wඑන්නෙ\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"අඩෝ බන් මොක\u001b[7mද වෙ\u001b[27mන්න\u001b[7mේ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"අඩෝ බ\u001b[7m්\u001b[27mන් මොක\u001b[7mඩ wඑ\u001b[27mන්න\u001b[7mෙ\u001b[27m\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">අඩෝ බ්න් මොකඩ wඑන්නෙ</div>\u001b[22m\n\u001b[2m      - unexpected value \"අඩෝ බ්න් මොකඩ wඑන්නෙ\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0002\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:43.746Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6defb-0002-Heavy-slang-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6defb-0002-Heavy-slang-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6defb-0002-Heavy-slang-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-3a125f2fd3bd81cf5052",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0003: Random symbols | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15391,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"!! මම යන\u001b[7mවා\u001b[27m ###\"\u001b[39m\nReceived: \u001b[31m\"!! මම යන\u001b[7mwඅ\u001b[27m ###\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!! මම යනwඅ ###</div>\u001b[22m\n\u001b[2m       - unexpected value \"!! මම යනwඅ ###\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"!! මම යන\u001b[7mවා\u001b[27m ###\"\u001b[39m\nReceived: \u001b[31m\"!! මම යන\u001b[7mwඅ\u001b[27m ###\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!! මම යනwඅ ###</div>\u001b[22m\n\u001b[2m       - unexpected value \"!! මම යනwඅ ###\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"!! මම යන\u001b[7mවා\u001b[27m ###\"\u001b[39m\nReceived: \u001b[31m\"!! මම යන\u001b[7mwඅ\u001b[27m ###\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!! මම යනwඅ ###</div>\u001b[22m\n\u001b[2m       - unexpected value \"!! මම යනwඅ ###\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0003\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:59.199Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-76ab3-3-Random-symbols-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-76ab3-3-Random-symbols-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-76ab3-3-Random-symbols-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-dbb092ddcd1af6dde57c",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0004: Long mixed text | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 16378,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7menavaa\u001b[27m and meeting එක reschedule කරන්න \u001b[7mවෙ\u001b[27mනවා.\"\u001b[39m\nReceived: \u001b[31m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7mඑනවා\u001b[27m and meeting එක reschedule කරන්න \u001b[7mwඑ\u001b[27mනවා.\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම office යනවා but traffic තියෙනවා නිසා අපි late …</div>\u001b[22m\n\u001b[2m       - unexpected value \"මම office යනවා but traffic තියෙනවා නිසා අපි late wඑනවා and meeting එක reschedule කරන්න wඑනවා.\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7menavaa\u001b[27m and meeting එක reschedule කරන්න \u001b[7mවෙ\u001b[27mනවා.\"\u001b[39m\nReceived: \u001b[31m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7mඑනවා\u001b[27m and meeting එක reschedule කරන්න \u001b[7mwඑ\u001b[27mනවා.\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම office යනවා but traffic තියෙනවා නිසා අපි late …</div>\u001b[22m\n\u001b[2m       - unexpected value \"මම office යනවා but traffic තියෙනවා නිසා අපි late wඑනවා and meeting එක reschedule කරන්න wඑනවා.\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7menavaa\u001b[27m and meeting එක reschedule කරන්න \u001b[7mවෙ\u001b[27mනවා.\"\u001b[39m\nReceived: \u001b[31m\"මම office යනවා but traffic තියෙනවා නිසා අපි late w\u001b[7mඑනවා\u001b[27m and meeting එක reschedule කරන්න \u001b[7mwඑ\u001b[27mනවා.\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම office යනවා but traffic තියෙනවා නිසා අපි late …</div>\u001b[22m\n\u001b[2m       - unexpected value \"මම office යනවා but traffic තියෙනවා නිසා අපි late wඑනවා and meeting එක reschedule කරන්න wඑනවා.\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0004\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:40:16.098Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-177a5--Long-mixed-text-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-177a5--Long-mixed-text-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-177a5--Long-mixed-text-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-fb7eb291aa9ec4b30202",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0005: No vowels | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 16169,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම ගෙදර යනවා\"\u001b[39m\nReceived: \u001b[31m\"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">mm ග්ඩ්‍ර ය්න්ව්</div>\u001b[22m\n\u001b[2m      - unexpected value \"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම ගෙදර යනවා\"\u001b[39m\nReceived: \u001b[31m\"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">mm ග්ඩ්‍ර ය්න්ව්</div>\u001b[22m\n\u001b[2m      - unexpected value \"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම ගෙදර යනවා\"\u001b[39m\nReceived: \u001b[31m\"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">mm ග්ඩ්‍ර ය්න්ව්</div>\u001b[22m\n\u001b[2m      - unexpected value \"mm ග්ඩ්‍ර ය්න්ව්\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0005\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:40:33.979Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-0290e-n-0005-No-vowels-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-0290e-n-0005-No-vowels-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-0290e-n-0005-No-vowels-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-c2ba2c1daa38a5afecdc",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0006: Repeated symbols | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15199,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"!!!!????\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!!!!????</div>\u001b[22m\n\u001b[2m      - unexpected value \"!!!!????\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"!!!!????\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!!!!????</div>\u001b[22m\n\u001b[2m      - unexpected value \"!!!!????\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"!!!!????\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    6 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    8 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">!!!!????</div>\u001b[22m\n\u001b[2m      - unexpected value \"!!!!????\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0006\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:40:51.640Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-cbe78-Repeated-symbols-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-cbe78-Repeated-symbols-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-cbe78-Repeated-symbols-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-2f7e48eb417a2ae1f774",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0007: Numeric heavy | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15300,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No meaningful output\"\u001b[39m\nReceived: \u001b[31m\"12345 67890\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">12345 67890</div>\u001b[22m\n\u001b[2m       - unexpected value \"12345 67890\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No meaningful output\"\u001b[39m\nReceived: \u001b[31m\"12345 67890\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">12345 67890</div>\u001b[22m\n\u001b[2m       - unexpected value \"12345 67890\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No meaningful output\"\u001b[39m\nReceived: \u001b[31m\"12345 67890\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    4 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    10 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">12345 67890</div>\u001b[22m\n\u001b[2m       - unexpected value \"12345 67890\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0007\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:08.296Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-92112-07-Numeric-heavy-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-92112-07-Numeric-heavy-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-92112-07-Numeric-heavy-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-b65ecc6ff05596d5c28a",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0008: Empty input | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13925,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"No output\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0008\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:25.073Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-70ade-0008-Empty-input-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-70ade-0008-Empty-input-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-70ade-0008-Empty-input-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-cd1933f39fc8e4c61153",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0009: Emoji input | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14553,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"Incorrect handling\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"Incorrect handling\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"Incorrect handling\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0009\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:40.549Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6be89-0009-Emoji-input-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6be89-0009-Emoji-input-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-6be89-0009-Emoji-input-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-bd40b7f61d7be3603558",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            },
+            {
+              "title": "Neg_Fun_0010: Broken sentence | IT23248076",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "Actual Output (Sinhala)",
+                      "description": ""
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14076,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම යන\u001b[7mවා\u001b[27m එහෙම නිසා\"\u001b[39m\nReceived: \u001b[31m\"මම යන\u001b[7mwඅ\u001b[27m එහෙම නිසා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම යනwඅ එහෙම නිසා</div>\u001b[22m\n\u001b[2m      - unexpected value \"මම යනwඅ එහෙම නිසා\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම යන\u001b[7mවා\u001b[27m එහෙම නිසා\"\u001b[39m\nReceived: \u001b[31m\"මම යන\u001b[7mwඅ\u001b[27m එහෙම නිසා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම යනwඅ එහෙම නිසා</div>\u001b[22m\n\u001b[2m      - unexpected value \"මම යනwඅ එහෙම නිසා\"\u001b[22m\n\n    at E:\\IT23248076\\tests\\translator.spec.js:78:32",
+                        "location": {
+                          "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                          "column": 32,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                            "column": 32,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-slate-50')\nExpected: \u001b[32m\"මම යන\u001b[7mවා\u001b[27m එහෙම නිසා\"\u001b[39m\nReceived: \u001b[31m\"මම යන\u001b[7mwඅ\u001b[27m එහෙම නිසා\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-slate-50')\u001b[22m\n\u001b[2m    9 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\"></div>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\u001b[2m    5 × locator resolved to <div class=\"w-full h-80 p-3 rounded-lg ring-1 ring-slate-300 whitespace-pre-wrap overflow-y-auto flex-grow bg-slate-50\">මම යනwඅ එහෙම නිසා</div>\u001b[22m\n\u001b[2m      - unexpected value \"මම යනwඅ එහෙම නිසා\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(outputArea)\u001b[33m.\u001b[39mtoHaveText(scenario\u001b[33m.\u001b[39mexpected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[90m// // 7. Verify Result (Assertions)\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[90m// // Note: Negative scenarios might fail this assertion, which validates the \"Failure\"\u001b[39m\u001b[0m\n\u001b[2m    at E:\\IT23248076\\tests\\translator.spec.js:78:32\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "TC ID: Neg_Fun_0010\n"
+                        },
+                        {
+                          "text": "Actual Output: \n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:56.607Z",
+                      "annotations": [
+                        {
+                          "type": "Actual Output (Sinhala)",
+                          "description": ""
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-783f9--Broken-sentence-IT23248076-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-783f9--Broken-sentence-IT23248076-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\IT23248076\\test-results\\artifacts\\tests-translator-IT3040-As-783f9--Broken-sentence-IT23248076-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\IT23248076\\tests\\translator.spec.js",
+                        "column": 32,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2900404ba802f3deb6d6-8e7cd328e25c30cff2ff",
+              "file": "tests/translator.spec.js",
+              "line": 53,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T10:36:49.718Z",
+    "duration": 321409.897,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 12,
+    "flaky": 0
+  }
+}
